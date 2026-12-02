@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+php-8.6.0-Win32-vs18-x64/
